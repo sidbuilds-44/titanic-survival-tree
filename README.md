@@ -40,6 +40,4 @@ pip install -r requirements.txt
 python src/train_tree.py
 ```
 
-## Notes
-- `pclass` and `class` carry overlapping information; one-hot encoding or dropping one is worth testing in future iterations.
-- For linear or ensemble comparisons, try `RandomForestClassifier` or `LogisticRegression` as baselines.
+
